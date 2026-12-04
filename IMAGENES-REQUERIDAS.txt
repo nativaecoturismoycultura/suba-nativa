@@ -1,0 +1,16 @@
+assets/icons/logo-zari.svg
+assets/images/bici-barrio.jpg
+assets/images/botanica.jpg
+assets/images/cafe.jpg
+assets/images/canasta.jpg
+assets/images/casa-patio.jpg
+assets/images/ceramica.jpg
+assets/images/cocina-huerta.jpg
+assets/images/hero-bicicleta.jpg
+assets/images/joyeria.jpg
+assets/images/refugio-verde.jpg
+assets/images/ruta-cerro.jpg
+assets/images/ruta-rios.jpg
+assets/images/ruta-sabana.jpg
+assets/images/tejidos.jpg
+assets/images/video-poster.jpg
